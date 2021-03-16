@@ -32,11 +32,11 @@
 
 ### 图床
 
-- [ ] POST /uploadimg
+- [x] POST /img/upload
 
   (cookie: token), [FILE] -> filename
 
-- [ ] GET /img/filename
+- [x] GET /img/filename
 
   -> [FILE]
 
