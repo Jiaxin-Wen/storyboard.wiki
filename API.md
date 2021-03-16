@@ -34,43 +34,43 @@
 
 - [ ] POST /uploadimg
 
-(cookie: token), [FILE] -> filename
+  (cookie: token), [FILE] -> filename
 
 - [ ] GET /img/filename
 
--> [FILE]
+  -> [FILE]
 
 ### 故事列表
 
 - [ ] GET /forum/listall
 
--> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
+  -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
 
 - [ ] GET /forum/listcategory
 
-category -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
+  category -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
 
 ### 故事
 
 - [ ] GET /thread/read
 
-id -> title, category, author, likes, bkimg, list(author, content, time)
+  id -> title, category, author, likes, bkimg, list(author, content, time)
 
 - [ ] POST /thread/new
 
-(cookie: token), title, category, content, bkimg -> id
+  (cookie: token), title, category, content, bkimg -> id
 
 - [ ] POST /thread/update
 
-(cookie: token), id, content ->
+  (cookie: token), id, content ->
 
 - [ ] GET /forum/categories
 
--> list(category)
+  -> list(category)
 
 ### AI生成
 
 - [x] POST /storygen
 
-context -> ..
+  context -> ..
 
