@@ -6,6 +6,10 @@
 
 ### 用户
 
+- [ ] GET /user/emailexists
+
+email ->
+
 - [ ] POST /user/create
 
 name, email, password, avatarurl -> userid
