@@ -6,67 +6,67 @@
 
 ### 用户
 
-- [] POST /user/create
+- [ ] POST /user/create
 
-- [] name, email, password, avatarurl -> userid
+name, email, password, avatarurl -> userid
 
-- [] POST /user/login
+- [ ] POST /user/login
 
-- [] email, password -> (cookie: userid, token)
+email, password -> (cookie: userid, token)
 
-GET /user/info
+- [ ] GET /user/info
 
 userid -> (name, email, avatarurl)
 
-GET /user/update
+- [ ] GET /user/update
 
 (cookie: token), name, avatarurl ->
 
-POST /user/logout
+- [ ] POST /user/logout
 
 (cookie: token) -> (clear cookie)
 
 ### 图床
 
-POST /uploadimg
+- [ ] POST /uploadimg
 
 (cookie: token), [FILE] -> filename
 
-GET /img/filename
+- [ ] GET /img/filename
 
 -> [FILE]
 
 ### 故事列表
 
-GET /forum/listall
+- [ ] GET /forum/listall
 
 -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
 
-GET /forum/listcategory
+- [ ] GET /forum/listcategory
 
 category -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
 
 ### 故事
 
-GET /thread/read
+- [ ] GET /thread/read
 
 id -> title, category, author, likes, bkimg, list(author, content, time)
 
-POST /thread/new
+- [ ] POST /thread/new
 
 (cookie: token), title, category, content, bkimg -> id
 
-POST /thread/update
+- [ ] POST /thread/update
 
 (cookie: token), id, content ->
 
-GET /forum/categories
+- [ ] GET /forum/categories
 
 -> list(category)
 
 ### AI生成
 
-POST /storygen
+- [x] POST /storygen
 
 context -> ..
 
