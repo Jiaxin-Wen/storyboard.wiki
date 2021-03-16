@@ -4,43 +4,69 @@
 
 200, 400, 401, 404, 500, ..
 
-
-
-GET /user/usernameexists
-
-username -> available/used
+### 用户
 
 POST /user/create
 
-username, password ->
+name, email, password, avatarurl -> userid
 
 POST /user/login
 
-username, password -> token
+email, password -> (cookie: userid, token)
+
+GET /user/info
+
+userid -> (name, email, avatarurl)
+
+GET /user/update
+
+(cookie: token), name, avatarurl ->
 
 POST /user/logout
 
-token -> 
+(cookie: token) -> (clear cookie)
+
+### 图床
+
+POST /uploadimg
+
+(cookie: token), [FILE] -> filename
+
+GET /img/filename
+
+-> [FILE]
+
+### 故事列表
 
 GET /forum/listall
 
--> list(title, category, id, author, time updated, likes)
+-> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
 
 GET /forum/listcategory
 
-category -> list(title, category, id, author, time updated, likes)
+category -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
+
+### 故事
 
 GET /thread/read
 
-id -> title, list(author, content, time)
+id -> title, category, author, likes, bkimg, list(author, content, time)
 
 POST /thread/new
 
-token, title, category, content -> id
+(cookie: token), title, category, content, bkimg -> id
 
 POST /thread/update
 
-token, id, content ->
+(cookie: token), id, content ->
 
+GET /forum/categories
 
+-> list(category)
+
+### AI生成
+
+POST /storygen
+
+context -> ..
 
