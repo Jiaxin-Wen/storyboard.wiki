@@ -6,27 +6,27 @@
 
 ### 用户
 
-- [ ] GET /user/emailexists
+- [x] GET /user/emailexists
 
 email ->
 
-- [ ] POST /user/create
+- [x] POST /user/create
 
 name, email, password, avatarurl -> userid
 
-- [ ] POST /user/login
+- [x] POST /user/login
 
 email, password -> (cookie: userid, token)
 
-- [ ] GET /user/info
+- [x] GET /user/info
 
 userid -> (name, email, avatarurl)
 
-- [ ] GET /user/update
+- [x] GET /user/update
 
 (cookie: token), name, avatarurl ->
 
-- [ ] POST /user/logout
+- [x] POST /user/logout
 
 (cookie: token) -> (clear cookie)
 
