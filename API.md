@@ -6,13 +6,13 @@
 
 ### 用户
 
-POST /user/create
+- [] POST /user/create
 
-name, email, password, avatarurl -> userid
+- [] name, email, password, avatarurl -> userid
 
-POST /user/login
+- [] POST /user/login
 
-email, password -> (cookie: userid, token)
+- [] email, password -> (cookie: userid, token)
 
 GET /user/info
 
