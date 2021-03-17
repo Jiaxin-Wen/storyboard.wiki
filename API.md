@@ -42,29 +42,29 @@
 
 ### 故事列表
 
-- [ ] GET /forum/listall
+- [x] GET /forum/listall
 
   -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
 
-- [ ] GET /forum/listcategory
+- [x] GET /forum/listcategory
 
-  category -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
+  category -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)	
 
 ### 故事
 
-- [ ] GET /thread/read
+- [x] GET /thread/read
 
-  id -> title, category, author, likes, bkimg, list(author, content, time)
+  id -> title, category, author, likes, bkimg, content`list(author, content, time)`
 
-- [ ] POST /thread/new
+- [x] POST /thread/new
 
   (cookie: token), title, category, content, bkimg -> id
 
-- [ ] POST /thread/update
+- [x] POST /thread/update
 
   (cookie: token), id, content ->
 
-- [ ] GET /forum/categories
+- [x] GET /forum/categories
 
   -> list(category)
 
