@@ -6,65 +6,65 @@
 
 ### 用户
 
-- [ ] GET /user/emailexists
+- [x] GET /user/emailexists
 
   email -> exists (true/false)
 
-- [ ] POST /user/create
+- [x] POST /user/create
 
   name, email, password, avatarurl -> userid
 
-- [ ] POST /user/login
+- [x] POST /user/login
 
   email, password -> (cookie: userid, token)
 
-- [ ] GET /user/info
+- [x] GET /user/info
 
   userid -> (name, email, avatarurl)
 
-- [ ] GET /user/update
+- [x] GET /user/update
 
   (cookie: token), name, avatarurl ->
 
-- [ ] POST /user/logout
+- [x] POST /user/logout
 
   (cookie: token) -> (clear cookie)
 
 ### 图床
 
-- [ ] POST /uploadimg
+- [x] POST /img/upload
 
   (cookie: token), [FILE] -> filename
 
-- [ ] GET /img/filename
+- [x] GET /img/filename
 
   -> [FILE]
 
 ### 故事列表
 
-- [ ] GET /forum/listall
+- [x] GET /forum/listall
 
   -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
 
-- [ ] GET /forum/listcategory
+- [x] GET /forum/listcategory
 
-  category -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)
+  category -> list(title, firstcontent, category, id, author, time updated, likes, bkimg)	
 
 ### 故事
 
-- [ ] GET /thread/read
+- [x] GET /thread/read
 
-  id -> title, category, author, likes, bkimg, list(author, content, time)
+  id -> title, category, author, likes, bkimg, content`list(author, content, time)`
 
-- [ ] POST /thread/new
+- [x] POST /thread/new
 
   (cookie: token), title, category, content, bkimg -> id
 
-- [ ] POST /thread/update
+- [x] POST /thread/update
 
   (cookie: token), id, content ->
 
-- [ ] GET /forum/categories
+- [x] GET /forum/categories
 
   -> list(category)
 
