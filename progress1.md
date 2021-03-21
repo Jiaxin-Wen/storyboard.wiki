@@ -85,11 +85,35 @@ https://documenter.getpostman.com/view/14809789/Tz5wVuBW
 
 ![image-20210321211354660](pic/image-20210321211354660.png)
 
+##### 模型query
+
+目前的query就是输入框中的内容，目前还未对query机制做更详细的设计。
+
+后续会用一些常见的summary方法，将整个context压缩后输入。
+
+- Keep the last R=200 tokens to ensure local consistency
+- summarize the preceding sentences into N=5 sentences
+- concatenate them
+
 ### 遇到的困难
 
 #### 智能补全功能
 
-模型遇到句号会截断，即很难从一个完整句子的结尾生成下一句。
+##### 薅羊毛的正确方式
+
+cpm的后端接口访问检查做的很全面，cookie中检查登录状态的connect.sid会每天更新。
+
+为了避免将connect.sid硬编码在代码中，并每天手动更新，我需要找到自动获取connect.sid的方法。
+
+通过观察登录过程中的request发送情况，我发现期间有一个302设置了connect.sid，结合cookie中的微信登录信息，终于实现了connect.sid的自动更新 。
+
+##### cpm的奇怪输出
+
+cpm的api对于进行到句子末尾的输入会有奇怪的返回，这一点我在demo中没有发现。
+
+还在迷惑中。。。
+
+<img src="pic/image-20210321213626252.png" alt="image-20210321213626252" style="zoom:50%;" />
 
 ### 时间安排
 
