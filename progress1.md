@@ -81,7 +81,9 @@ https://documenter.getpostman.com/view/14809789/Tz5wVuBW
 
 - message表：存储用户发送的消息
 
-各表之间的关联关系如下图所示
+各表的具体内容、关联关系如下图所示
+
+![image-20210321210022237](pic/image-20210321210022237.png)
 
 ### 遇到的困难
 
