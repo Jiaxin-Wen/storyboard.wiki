@@ -7,7 +7,8 @@
 ### TODO
 
 - 新增类别
-- fork的前端
+  - 接口ready
+- fork
   - 一个message点击fork要显示该节点孩子的list
     - TODO: 要显示哪些信息
 - 故事点赞
